@@ -1,6 +1,6 @@
 # Pare e pense 2027
 
-[![Pare e pense 2027](guia/assets/banner.jpg)](https://inematds.github.io/pare-e-pense-2027/guia/)
+[![Pare e pense 2027](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pare-e-pense-2027/guia/)
 
 [English](README.en.md) · [Español](README.es.md)
 **Como será seu futuro daqui em diante?** Um kit gratuito para trabalhadores, autônomos e pequenos negócios pensarem nas mudanças trazidas pela IA e pela robótica e executarem um plano de 30 dias.

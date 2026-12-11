@@ -1,6 +1,6 @@
 # Pare e pense 2027
 
-[![Stop and Think 2027](guia/assets/banner-en.jpg)](https://inematds.github.io/pare-e-pense-2027/guia/en/)
+[![Stop and Think 2027](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pare-e-pense-2027/guia/en/)
 
 [Português](README.md) · [Español](README.es.md)
 
